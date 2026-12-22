@@ -53,8 +53,8 @@ export function mountTuner(root: HTMLElement): () => void {
 
       <div class="card tuner-display mb-4">
         <div class="card-body text-center">
-          <div class="tuner-note display-4 fw-semibold" data-field="note">—</div>
-          <div class="text-muted mb-3" data-field="frequency">— Hz</div>
+          <div class="tuner-note display-4 fw-semibold" data-field="note">-</div>
+          <div class="text-muted mb-3" data-field="frequency">- Hz</div>
           <div class="tuner-meter mx-auto mb-2" aria-hidden="true">
             <div class="tuner-meter-track">
               <div class="tuner-meter-center"></div>
@@ -65,7 +65,7 @@ export function mountTuner(root: HTMLElement): () => void {
         </div>
       </div>
 
-      <div class="mb-2 fw-medium">Strings <span class="text-muted fw-normal">(optional — auto-detects otherwise)</span></div>
+      <div class="mb-2 fw-medium">Strings <span class="text-muted fw-normal">(optional - auto-detects otherwise)</span></div>
       <div class="d-flex flex-wrap gap-2" data-field="strings"></div>
     </div>
   `
@@ -124,8 +124,8 @@ export function mountTuner(root: HTMLElement): () => void {
 
       if (Math.abs(smoothedNeedlePercent - 50) < 0.4) {
         resetSmoothedState()
-        noteEl.textContent = '—'
-        freqEl.textContent = '— Hz'
+        noteEl.textContent = '-'
+        freqEl.textContent = '- Hz'
         centsEl.textContent = listening ? 'Listening…' : 'Play a string to begin'
         centsEl.className = 'small text-muted'
         if (!selectedString) {
@@ -134,8 +134,8 @@ export function mountTuner(root: HTMLElement): () => void {
       }
       return
     } else {
-      noteEl.textContent = '—'
-      freqEl.textContent = '— Hz'
+      noteEl.textContent = '-'
+      freqEl.textContent = '- Hz'
       centsEl.textContent = listening ? 'Listening…' : 'Play a string to begin'
       centsEl.className = 'small text-muted'
       needleEl.style.left = `${smoothedNeedlePercent}%`
@@ -173,7 +173,7 @@ export function mountTuner(root: HTMLElement): () => void {
     } else {
       smoothedNeedlePercent = easeToward(smoothedNeedlePercent, 50, dtMs, RETURN_TAU_MS)
       needleEl.style.left = `${smoothedNeedlePercent}%`
-      centsEl.textContent = 'Signal unclear — try plucking louder'
+      centsEl.textContent = 'Signal unclear - try plucking louder'
       centsEl.className = 'small text-muted'
     }
   }

@@ -8,7 +8,7 @@ import { tools } from './tools/registry'
 initTheme()
 mountThemeToggle()
 
-const { content, setActiveNav } = mountShell(tools)
+const { content, setActiveNav, bindNavigate } = mountShell(tools)
 
 const router = createRouter(tools, {
   content,
@@ -16,4 +16,5 @@ const router = createRouter(tools, {
   onRouteChange: (path) => setActiveNav(path === '/' ? '' : path),
 })
 
+bindNavigate(router.navigate)
 router.render()

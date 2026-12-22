@@ -66,8 +66,8 @@ The home page and navbar are built from `tools/registry.ts` automatically.
 
 Add `src/tools/<your-tool>/` with at least:
 
-- **`index.ts`** — exports a `Tool` object (metadata + `mount`).
-- **`view.ts`** (or similar) — implements `mount(root: HTMLElement)`.
+- **`index.ts`** - exports a `Tool` object (metadata + `mount`).
+- **`view.ts`** (or similar) - implements `mount(root: HTMLElement)`.
 
 Example `index.ts`:
 
@@ -119,7 +119,7 @@ Order in the array is the order on the home page. The navbar lists every tool; k
 
 - Prefer browser APIs and small npm packages.
 - Add packages with `yarn add <package>`; keep tool-specific logic inside the tool folder.
-- Avoid secrets, API keys, and server-only code — there is no backend.
+- Avoid secrets, API keys, and server-only code - there is no backend.
 
 ### 4. UI and theme
 

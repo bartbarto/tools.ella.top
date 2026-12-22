@@ -23,7 +23,7 @@ export function mountPdfCombine(root: HTMLElement): () => void {
   root.innerHTML = `
     <div class="pdf-combine">
       <p class="text-muted mb-4">
-        Add one or more PDFs, then drag pages in the sidebar to reorder or combine — like Preview on macOS.
+        Add one or more PDFs, then drag pages in the sidebar to reorder or combine - like Preview on macOS.
         Everything stays in your browser.
       </p>
       <div class="d-flex flex-wrap gap-2 mb-3">

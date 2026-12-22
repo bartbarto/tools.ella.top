@@ -16,6 +16,35 @@ body {
   border-radius: var(--bs-border-radius);
 }
 
+.nav-tool-search-results {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  max-height: min(70vh, 18rem);
+  overflow-y: auto;
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  box-shadow: var(--bs-box-shadow);
+  padding: 0.35rem 0;
+}
+
+.nav-tool-search-results [role='option'].active {
+  background: var(--bs-tertiary-bg);
+}
+
+.nav-tool-search-option {
+  padding: 0.45rem 0.75rem;
+  color: var(--bs-body-color);
+}
+
+.nav-tool-search-option:hover,
+.nav-tool-search-results [role='option'].active .nav-tool-search-option {
+  background: var(--bs-tertiary-bg);
+}
+
 .tuner-display .tuner-note {
   letter-spacing: 0.02em;
 }
@@ -57,6 +86,15 @@ body {
 
 .tuner-string-btn.active {
   font-weight: 600;
+}
+
+.timer-card .timer-display {
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-duration-inputs input[type='number'] {
+  font-variant-numeric: tabular-nums;
 }
 
 .visualizer-stage {

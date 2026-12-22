@@ -20,7 +20,7 @@ export function mountConverter(root: HTMLElement): () => void {
     <div class="converter">
       <p class="text-muted mb-2">${limitsSummary()}</p>
       <p class="small text-muted mb-4">
-        FFmpeg runs entirely in your browser. Large files are slow and memory-heavy — keep uploads modest.
+        FFmpeg runs entirely in your browser. Large files are slow and memory-heavy - keep uploads modest.
       </p>
 
       <div class="card mb-4">

@@ -31,7 +31,7 @@ export function mountVisualizer(root: HTMLElement): () => void {
         <div class="col-md-6">
           <label class="form-label" for="viz-file">Audio file</label>
           <input type="file" class="form-control" id="viz-file" accept="audio/*" />
-          <div class="form-text">Max ${Math.round(MAX_AUDIO_FILE_BYTES / (1024 * 1024))} MB — processed locally in your browser.</div>
+          <div class="form-text">Max ${Math.round(MAX_AUDIO_FILE_BYTES / (1024 * 1024))} MB - processed locally in your browser.</div>
         </div>
         <div class="col-md-6">
           <label class="form-label" for="viz-preset">Visualization</label>
@@ -51,7 +51,7 @@ export function mountVisualizer(root: HTMLElement): () => void {
             step="0.05"
             value="1"
           />
-          <div class="form-text">Boost quiet input or tame hot tracks — affects bars, scope, and shaders.</div>
+          <div class="form-text">Boost quiet input or tame hot tracks - affects bars, scope, and shaders.</div>
         </div>
       </div>
 
@@ -148,7 +148,7 @@ export function mountVisualizer(root: HTMLElement): () => void {
     }
   }
 
-  /** One canvas cannot host both 2D and WebGL — show the layer for the active preset. */
+  /** One canvas cannot host both 2D and WebGL - show the layer for the active preset. */
   function syncCanvasLayers(useWebGl: boolean): void {
     canvas2d.classList.toggle('d-none', useWebGl)
     canvasGl.classList.toggle('d-none', !useWebGl)
@@ -232,7 +232,7 @@ export function mountVisualizer(root: HTMLElement): () => void {
     try {
       await audio.playFile()
     } catch {
-      setStatus('Playback was blocked — try clicking Play again.')
+      setStatus('Playback was blocked - try clicking Play again.')
     }
   })
 
@@ -248,7 +248,7 @@ export function mountVisualizer(root: HTMLElement): () => void {
       } else {
         await audio.startMic()
         startTime = performance.now()
-        setStatus('Microphone on — play or sing something.')
+        setStatus('Microphone on - play or sing something.')
       }
     } catch {
       setStatus('Microphone access was denied or unavailable.')
