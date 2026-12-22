@@ -5,6 +5,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>tools.ella.top</title>
+    <script>
+      (function () {
+        var key = 'tools.ella.theme'
+        var stored = localStorage.getItem(key)
+        var pref = stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'system'
+        document.documentElement.setAttribute('data-bs-theme', pref === 'system' ? 'auto' : pref)
+      })()
+    </script>
   </head>
   <body>
     <div id="app"></div>
