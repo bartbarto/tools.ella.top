@@ -1,0 +1,89 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+  min-height: 100vh;
+}
+
+.tuner-display .tuner-note {
+  letter-spacing: 0.02em;
+}
+
+.tuner-meter {
+  max-width: 280px;
+  height: 1.5rem;
+}
+
+.tuner-meter-track {
+  position: relative;
+  height: 100%;
+  background: var(--bs-secondary-bg);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.tuner-meter-center {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--bs-success);
+  opacity: 0.7;
+}
+
+.tuner-meter-needle {
+  position: absolute;
+  top: 10%;
+  bottom: 10%;
+  width: 4px;
+  margin-left: -2px;
+  left: 50%;
+  background: var(--bs-primary);
+  border-radius: 2px;
+}
+
+.tuner-string-btn.active {
+  font-weight: 600;
+}
+
+.visualizer-stage {
+  position: relative;
+  background: #050508;
+  aspect-ratio: 16 / 9;
+}
+
+.visualizer-stage:fullscreen {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+
+.visualizer-stage:-webkit-full-screen {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+
+.visualizer-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+}
+
+.visualizer-stage:fullscreen .visualizer-canvas,
+.visualizer-stage:-webkit-full-screen .visualizer-canvas {
+  min-height: 0;
+  height: 100%;
+}
+
+.converter .progress {
+  height: 1.25rem;
+}
