@@ -4,6 +4,7 @@ import { pdfCombineTool } from './pdf-combine'
 import { tunerTool } from './tuner'
 import { timerTool } from './timer'
 import { visualizerTool } from './visualizer'
+import { metadataTool } from './metadata'
 
 export const tools: Tool[] = [
   tunerTool,
@@ -11,4 +12,5 @@ export const tools: Tool[] = [
   visualizerTool,
   pdfCombineTool,
   timerTool,
+  metadataTool,
 ]

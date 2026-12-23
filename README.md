@@ -143,6 +143,7 @@ Order in the array is the order on the home page. The navbar lists every tool; k
 - Depends on `@ffmpeg/ffmpeg` and a large WASM binary.
 - Dev and preview set **Cross-Origin-Opener-Policy** and **Cross-Origin-Embedder-Policy** in `vite.config.ts`.
 - Production hosts should send the same headers (`public/_headers` is there for Netlify-style setups).
+- **TODO:** WebM AV1 re-encode (custom `libaom-av1`) — UI and args are in place; stock `@ffmpeg/core` does not ship an AV1 encoder yet (`encoder-probe.ts`).
 
 ### PDF combine
 

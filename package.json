@@ -16,9 +16,12 @@
   },
   "dependencies": {
     "@ffmpeg/core": "^0.13.0",
+    "@ffmpeg/core-mt": "^0.13.0",
     "@ffmpeg/ffmpeg": "^0.13.0",
     "@ffmpeg/util": "^0.13.0",
     "bootstrap": "^5.3.9",
+    "exifr": "^7.1.3",
+    "mp4box": "^2.6.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
     "pitchy": "^4.1.0"
